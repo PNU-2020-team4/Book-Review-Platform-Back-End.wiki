@@ -7,7 +7,8 @@ Response data : { responseCode : 200 }
 
 **2. /login : 회원가입, 로그인**
 
-Request data : {id, name, nick, email, age, gender, birth, profile_image}
+Request data : 
+{"id":"12", "name":"Hi", "nick":"Test", "birth":"0912", "email":"test@test.com", "age":"19-20", "gender":"M"}
 Response data : {id, name, nick, email, age, gender, birth, hist_cnt} 
 
 **3. /mypage : 개인정보 조회**
