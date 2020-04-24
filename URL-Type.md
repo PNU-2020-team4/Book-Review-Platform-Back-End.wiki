@@ -9,9 +9,27 @@ Response data : { responseCode : 200 }
 
 Request data : 
 ```json
-{"id":"12", "name":"Hi", "nick":"Test", "birth":"0912", "email":"test@test.com", "age":"19-20", "gender":"M"}
+{
+"id":"12", 
+"name":"Hi", 
+"nick":"Test", 
+"birth":"0912", 
+"email":"test@test.com", 
+"age":"19-20", 
+"gender":"M"
+}
 ```
+Response data : 
 ```json
-Response data : {"id":"12", "name":"Hi", "nick":"Test", "birth":"0912", "email":"test@test.com", "age":"19-20", "gender":"M", hist_cnt: 0}
+{
+"id":"12", 
+"name":"Hi", 
+"nick":"Test", 
+"birth":"0912", 
+"email":"test@test.com", 
+"age":"19-20", 
+"gender":"M", 
+"hist_cnt": 0
+}
 ```
 **3. /mypage : 개인정보 조회**
