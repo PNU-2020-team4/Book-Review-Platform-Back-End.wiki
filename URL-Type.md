@@ -9,7 +9,7 @@ Response data : { responseCode : 200 }
 
 Request data : 
 ```json
-{
+data = {
 "id":"12", 
 "name":"Hi", 
 "nick":"Test", 
