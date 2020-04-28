@@ -12,11 +12,12 @@ Request data :
 data = {
 "id":"12", 
 "name":"Hi", 
-"nick":"Test", 
-"birth":"0912", 
+"nickname":"Test", 
+"birthday":"0912", 
 "email":"test@test.com", 
 "age":"19-20", 
-"gender":"M"
+"gender":"M",
+"profile_image":"ddd.jpg"
 }
 ```
 Response data : 
@@ -24,11 +25,12 @@ Response data :
 {
 "id":"12", 
 "name":"Hi", 
-"nick":"Test", 
-"birth":"0912", 
+"nickname":"Test", 
+"birthday":"0912", 
 "email":"test@test.com", 
 "age":"19-20", 
 "gender":"M", 
+"profile_image":"ddd.jpg", 
 "hist_cnt": 0
 }
 ```
